@@ -2,6 +2,10 @@
 
 Sync GitHub issues assigned to you into existing Obsidian notes. Includes closed issues, new-assignment notifications and collapsible README previews.
 
+## URL
+
+https://obsidian.md/plugins?id=issue-bridge
+
 ## Setup
 
 1. Install with BRAT or copy `main.js`, `manifest.json` and `styles.css` from [Releases](https://github.com/committed-sins/obsidian-plugin-issue-bridge/releases/latest) into `<vault>/.obsidian/plugins/issue-bridge/`.
