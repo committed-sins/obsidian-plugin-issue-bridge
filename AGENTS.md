@@ -11,4 +11,4 @@
 - Retain the original upstream MIT notices in source and built artifacts. Record the upstream commit and adaptations in THIRD_PARTY_NOTICES.md.
 - The authorized initial deployment target is `C:/Users/mj/Obsidian/Test`; use ignored `.env.local` or `OBSIDIAN_VAULT`. Copy only the three build artifacts and preserve settings and activation.
 - Use Allman opening braces for authored functions, block-bodied arrows, methods, constructors, classes and comparable declarations. Preserve existing control-flow/object-literal brace placement. Never reformat generated or third-party files.
-- Name agent branches `<agent>/<topic>`, for example `claude/save-backup`: two to four English words in kebab-case that say what the work is about. Rename generated names such as `claude/project-thread-x7k2p9` before the first push.
+- Name branches created by AI tools `<tool>/<topic>`: the tool's own prefix, then two to four English words in kebab-case that say what the work is about, such as `save-backup`. Rename generated names such as `<tool>/project-thread-x7k2p9` before the first push.
